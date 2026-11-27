@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JARVIS AI | Official Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">J.A.R.V.I.S<span>.</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="outline-btn" onclick="showLogin()">LOGIN</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="reactor">
+        <div class="reactor-core"></div>
+      </div>
+      <p class="eyebrow">STARK INDUSTRIES • PERSONAL AI SYSTEM</p>
+      <h1>MEET YOUR <span>JARVIS</span></h1>
+      <p class="subtitle">
+        Your intelligent personal assistant. One system. Multiple devices.
+      </p>
+      <a class="primary-btn" href="#downloads">EXPLORE DOWNLOADS</a>
+      <p class="status"><span class="dot"></span> SYSTEM ONLINE</p>
+    </section>
+
+    <section class="section" id="features">
+      <p class="eyebrow">INTELLIGENCE REDEFINED</p>
+      <h2>Powerful <span>Features</span></h2>
+      <div class="cards">
+        <article class="feature-card">
+          <div class="symbol">◉</div>
+          <h3>AI Intelligence</h3>
+          <p>Interact with your personal AI assistant.</p>
+        </article>
+        <article class="feature-card">
+          <div class="symbol">⌁</div>
+          <h3>Voice Assistant</h3>
+          <p>Experience hands-free voice interaction on supported devices.</p>
+        </article>
+        <article class="feature-card">
+          <div class="symbol">▣</div>
+          <h3>Smart Interface</h3>
+          <p>A futuristic dashboard designed for your workflow.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section downloads" id="downloads">
+      <p class="eyebrow">GET YOUR ASSISTANT</p>
+      <h2>Choose Your <span>Platform</span></h2>
+      <div class="cards">
+        <article class="download-card">
+          <div class="symbol">▣</div>
+          <h3>JARVIS for Windows</h3>
+          <p>Desktop assistant for Windows 10 and Windows 11.</p>
+          <a class="download-btn" id="windowsDownload" href="#" onclick="downloadNotice(event,'Windows')">DOWNLOAD .EXE</a>
+          <small>Coming soon</small>
+        </article>
+        <article class="download-card">
+          <div class="symbol">▯</div>
+          <h3>JARVIS for Android</h3>
+          <p>Mobile application for compatible Android devices.</p>
+          <a class="download-btn" id="androidDownload" href="#" onclick="downloadNotice(event,'Android')">DOWNLOAD .APK</a>
+          <small>Coming soon</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="eyebrow">THE FUTURE IS HERE</p>
+      <h2>About <span>JARVIS</span></h2>
+      <p>
+        JARVIS is a personal AI assistant project built to bring
+        intelligent technology closer to everyday life.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">J.A.R.V.I.S<span>.</span></div>
+    <p>Personal AI Assistant Project</p>
+    <p>© 2026 JARVIS. All rights reserved.</p>
+  </footer>
+
+  <div class="modal" id="loginModal">
+    <div class="modal-box">
+      <button class="close" onclick="closeLogin()">×</button>
+      <p class="eyebrow">SECURE ACCESS</p>
+      <h2>JARVIS <span>LOGIN</span></h2>
+      <input id="username" type="text" placeholder="Enter username">
+      <input id="password" type="password" placeholder="Enter password">
+      <button class="primary-btn" onclick="login()">LOGIN</button>
+      <p id="loginMessage"></p>
+      <small>Demo login only. No real account is created.</small>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
